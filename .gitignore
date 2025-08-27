@@ -1,0 +1,28 @@
+# Node.js dependencies
+node_modules/
+.env
+*.log
+
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor specific
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+coverage/
